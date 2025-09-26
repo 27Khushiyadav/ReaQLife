@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - ResQLink</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container d-flex align-items-center justify-content-center" style="min-height: 100vh;">
+        <div class="card shadow p-4 w-100" style="max-width: 500px;">
+            <h2 class="mb-4 text-center text-primary">User Authentication</h2>
+            <ul class="nav nav-tabs mb-3 d-none" id="authTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="register-tab" data-bs-toggle="tab" data-bs-target="#register" type="button" role="tab">Register</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#login" type="button" role="tab">Sign In</button>
+                </li>
+            </ul>
+            <div class="tab-content" id="authTabContent">
+                <div class="tab-pane fade show active" id="login" role="tabpanel">
+                    <form>
+                        <div class="mb-3">
+                            <label for="emailLogin" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="emailLogin" placeholder="Enter email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="passwordLogin" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="passwordLogin" placeholder="Password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Sign In</button>
+                        <div class="mt-3 text-center">
+                            <a href="#" class="text-decoration-none">Forgot password?</a>
+                        </div>
+                        <div class="mt-3 text-center">
+                            <button type="button" class="btn btn-outline-danger w-100"><i class="fab fa-google me-2"></i>Continue with Google</button>
+                        </div>
+                        <div class="mt-3 text-center">
+                            <span>Not signed in? <a href="registration.html" class="text-primary">Register</a></span>
+                        </div>
+                    </form>
+                </div>
+                <div class="tab-pane fade" id="register" role="tabpanel">
+                    <form>
+                        <div class="mb-3">
+                            <label for="firstName" class="form-label">First Name</label>
+                            <input type="text" class="form-control" id="firstName" placeholder="First Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="lastName" class="form-label">Last Name</label>
+                            <input type="text" class="form-control" id="lastName" placeholder="Last Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="emailReg" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="emailReg" placeholder="Enter email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" id="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="address" class="form-label">Address</label>
+                            <input type="text" class="form-control" id="address" placeholder="Address" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="city" class="form-label">City</label>
+                            <input type="text" class="form-control" id="city" placeholder="City" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="pincode" class="form-label">Pincode</label>
+                            <input type="text" class="form-control" id="pincode" placeholder="Pincode" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="passwordReg" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="passwordReg" placeholder="Password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Register</button>
+                        <div class="mt-3 text-center">
+                            <button type="button" class="btn btn-outline-danger w-100"><i class="fab fa-google me-2"></i>Continue with Google</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+    <script src="js/login.js"></script>
+</html>

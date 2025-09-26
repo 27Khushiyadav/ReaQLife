@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>ResQLife - Hospital Registration</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container py-5">
+        <h1 class="mb-4 text-center text-primary">Hospital Registration</h1>
+        <form class="bg-light p-4 rounded shadow mx-auto" style="max-width:500px;">
+            <div class="mb-3">
+                <label for="hospitalName" class="form-label">Hospital Name</label>
+                <input type="text" class="form-control" id="hospitalName" required>
+            </div>
+            <div class="mb-3">
+                <label for="hospitalLocation" class="form-label">Location</label>
+                <input type="text" class="form-control" id="hospitalLocation" required>
+            </div>
+            <div class="mb-3">
+                <label for="hospitalOwner" class="form-label">Owner Name</label>
+                <input type="text" class="form-control" id="hospitalOwner" required>
+            </div>
+            <div class="mb-3">
+                <label for="hospitalContact" class="form-label">Contact Number</label>
+                <input type="tel" class="form-control" id="hospitalContact" required>
+            </div>
+            <div class="mb-3">
+                <label for="hospitalEmail" class="form-label">Email Address</label>
+                <input type="email" class="form-control" id="hospitalEmail" required>
+            </div>
+            <div class="mb-3">
+                <label for="hospitalCapacity" class="form-label">Bed Capacity</label>
+                <input type="number" class="form-control" id="hospitalCapacity" min="1">
+            </div>
+            <div class="mb-3">
+                <label for="hospitalSpecialties" class="form-label">Specialties</label>
+                <input type="text" class="form-control" id="hospitalSpecialties" placeholder="e.g. Cardiology, Oncology">
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Register Hospital</button>
+        </form>
+    </div>
+</body>
+</html>
